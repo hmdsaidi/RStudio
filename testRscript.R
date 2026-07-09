@@ -1,0 +1,1 @@
+print("Hi, first R script, and lived in Git!")
